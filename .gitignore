@@ -1,0 +1,5 @@
+ref_*.qmd
+_site/
+.jekyll-cache/
+.jekyll-metadata
+node_modules/
