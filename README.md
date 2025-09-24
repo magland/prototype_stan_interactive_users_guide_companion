@@ -4,9 +4,9 @@ This project provides an interactive companion to the Stan User's Guide.
 
 [View the live demo here](https://magland.github.io/prototype_stan_interactive_users_guide_companion/)
 
-See the chapters/ folder for the source files. You'll notice markdown files that embed Stan Playground iframes. Two methods are demonstrated:
-* Including the stan program and data directly in the markdown file
-* Referencing external stan and data files that are included in the build
+See the chapters/ folder for the source files. You'll notice markdown files that embed Stan Playground iframes.
+
+In addition to being able to embed the stan program and data directly in the markdown file (as shown in other examples), this project shows how to reference external stan and data files that are included in the build.
 
 ## Local Development
 
