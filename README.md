@@ -2,6 +2,8 @@
 
 This project provides an interactive companion to the Stan User's Guide.
 
+[View the live demo here](https://magland.github.io/prototype_stan_interactive_users_guide_companion/)
+
 ## Project Overview
 
 This prototype demonstrates how to create an interactive companion for the Stan User's Guide. It combines Jekyll for static site generation with a Node.js proxy server to handle CORS issues during local development.
